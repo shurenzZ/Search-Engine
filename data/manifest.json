@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "hash": "74828660e2a515a2",
- "generatedAt": "2026-11-30T23:41:48.370Z",
- "generatedAtMs": 1796082108370,
- "itemCount": 190,
+ "hash": "d33d107e8d7d7c6b",
+ "generatedAt": "2026-12-01T12:13:41.669Z",
+ "generatedAtMs": 1796127221669,
+ "itemCount": 230,
  "okCount": 23,
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "id": "arxiv",
    "ok": true,
-   "count": 0,
+   "count": 40,
    "error": ""
   },
   {
