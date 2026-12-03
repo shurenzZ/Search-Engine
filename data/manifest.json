@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "hash": "3e7eb69acbe5a0b3",
- "generatedAt": "2026-12-02T10:56:08.244Z",
- "generatedAtMs": 1796208968244,
- "itemCount": 232,
+ "hash": "6d06605ab732cf33",
+ "generatedAt": "2026-12-03T13:20:37.720Z",
+ "generatedAtMs": 1796304037720,
+ "itemCount": 234,
  "okCount": 23,
  "sources": [
   {
@@ -17,7 +17,7 @@
    "ok": true,
    "count": 40,
    "error": "",
-   "warning": "Atom 接口暂不可用，已从官方 RSS 收录新稿：HTTP 403"
+   "warning": "Atom 接口暂不可用，已从官方 RSS 收录新稿：The operation was aborted due to timeout"
   },
   {
    "id": "openai",
@@ -28,19 +28,19 @@
   {
    "id": "googleai",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "error": ""
   },
   {
    "id": "deepmind",
    "ok": true,
-   "count": 6,
+   "count": 4,
    "error": ""
   },
   {
    "id": "anthropic",
    "ok": true,
-   "count": 26,
+   "count": 27,
    "error": ""
   },
   {
@@ -106,7 +106,7 @@
   {
    "id": "release-transformers",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": ""
   },
   {
@@ -118,7 +118,7 @@
   {
    "id": "research-search",
    "ok": true,
-   "count": 4,
+   "count": 7,
    "error": ""
   },
   {
