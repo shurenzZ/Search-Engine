@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "hash": "817d7d33a45cc55b",
- "generatedAt": "2026-12-05T16:36:57.582Z",
- "generatedAtMs": 1796488617582,
- "itemCount": 195,
+ "hash": "2a5ae34400ea1608",
+ "generatedAt": "2026-12-05T22:50:48.773Z",
+ "generatedAtMs": 1796511048773,
+ "itemCount": 197,
  "okCount": 23,
  "sources": [
   {
@@ -39,7 +39,7 @@
   {
    "id": "anthropic",
    "ok": true,
-   "count": 27,
+   "count": 28,
    "error": ""
   },
   {
@@ -117,7 +117,7 @@
   {
    "id": "research-search",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": ""
   },
   {
