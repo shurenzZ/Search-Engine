@@ -1,10 +1,10 @@
 {
  "schema": 2,
- "hash": "2a5ae34400ea1608",
- "generatedAt": "2026-12-05T22:50:48.773Z",
- "generatedAtMs": 1796511048773,
- "itemCount": 197,
- "okCount": 23,
+ "hash": "b1548b991c051c30",
+ "generatedAt": "2026-12-06T03:55:21.348Z",
+ "generatedAtMs": 1796529321348,
+ "itemCount": 192,
+ "okCount": 20,
  "sources": [
   {
    "id": "hf",
@@ -39,7 +39,7 @@
   {
    "id": "anthropic",
    "ok": true,
-   "count": 28,
+   "count": 26,
    "error": ""
   },
   {
@@ -98,26 +98,26 @@
   },
   {
    "id": "release-pytorch",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "id": "release-transformers",
-   "ok": true,
-   "count": 1,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "release-vllm",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "id": "research-search",
    "ok": true,
-   "count": 6,
+   "count": 4,
    "error": ""
   },
   {
