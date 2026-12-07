@@ -1,10 +1,10 @@
 {
  "schema": 2,
- "hash": "dd031b60ae50d56f",
- "generatedAt": "2026-12-07T02:53:26.798Z",
- "generatedAtMs": 1796612006798,
- "itemCount": 188,
- "okCount": 23,
+ "hash": "a4224f29ad698599",
+ "generatedAt": "2026-12-07T13:16:51.429Z",
+ "generatedAtMs": 1796649411429,
+ "itemCount": 219,
+ "okCount": 22,
  "sources": [
   {
    "id": "hf",
@@ -75,26 +75,26 @@
   {
    "id": "arxiv-math",
    "ok": true,
-   "count": 0,
+   "count": 12,
    "error": ""
   },
   {
    "id": "arxiv-physics",
    "ok": true,
-   "count": 0,
+   "count": 12,
    "error": ""
   },
   {
    "id": "arxiv-cs",
    "ok": true,
-   "count": 0,
+   "count": 12,
    "error": ""
   },
   {
    "id": "jacm",
-   "ok": true,
-   "count": 8,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "The operation was aborted due to timeout"
   },
   {
    "id": "release-pytorch",
@@ -117,7 +117,7 @@
   {
    "id": "research-search",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": ""
   },
   {
@@ -142,7 +142,7 @@
   {
    "id": "ghtrend",
    "ok": true,
-   "count": 12,
+   "count": 16,
    "error": ""
   }
  ]
