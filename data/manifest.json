@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "hash": "cf9669683e8ac182",
- "generatedAt": "2026-12-08T03:11:05.048Z",
- "generatedAtMs": 1796699465048,
- "itemCount": 230,
+ "hash": "0979f70ae369938a",
+ "generatedAt": "2026-12-08T14:22:59.260Z",
+ "generatedAtMs": 1796739779260,
+ "itemCount": 235,
  "okCount": 23,
  "sources": [
   {
@@ -33,7 +33,7 @@
   {
    "id": "deepmind",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": ""
   },
   {
@@ -111,7 +111,7 @@
   {
    "id": "release-vllm",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
@@ -142,7 +142,7 @@
   {
    "id": "ghtrend",
    "ok": true,
-   "count": 16,
+   "count": 21,
    "error": ""
   }
  ]
