@@ -1,10 +1,10 @@
 {
  "schema": 2,
- "hash": "a4224f29ad698599",
- "generatedAt": "2026-12-07T13:16:51.429Z",
- "generatedAtMs": 1796649411429,
- "itemCount": 219,
- "okCount": 22,
+ "hash": "cf9669683e8ac182",
+ "generatedAt": "2026-12-08T03:11:05.048Z",
+ "generatedAtMs": 1796699465048,
+ "itemCount": 230,
+ "okCount": 23,
  "sources": [
   {
    "id": "hf",
@@ -33,13 +33,13 @@
   {
    "id": "deepmind",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": ""
   },
   {
    "id": "anthropic",
    "ok": true,
-   "count": 26,
+   "count": 27,
    "error": ""
   },
   {
@@ -57,7 +57,7 @@
   {
    "id": "meta-ml",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": ""
   },
   {
@@ -92,9 +92,9 @@
   },
   {
    "id": "jacm",
-   "ok": false,
-   "count": 0,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "count": 8,
+   "error": ""
   },
   {
    "id": "release-pytorch",
@@ -105,7 +105,7 @@
   {
    "id": "release-transformers",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
@@ -117,7 +117,7 @@
   {
    "id": "research-search",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": ""
   },
   {
