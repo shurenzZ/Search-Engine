@@ -1,10 +1,10 @@
 {
  "schema": 2,
- "hash": "27edf01d3e74466f",
- "generatedAt": "2026-12-10T18:58:19.500Z",
- "generatedAtMs": 1796929099500,
+ "hash": "c714e59a66b3d96e",
+ "generatedAt": "2026-12-11T09:42:37.548Z",
+ "generatedAtMs": 1796982157548,
  "itemCount": 219,
- "okCount": 20,
+ "okCount": 19,
  "sources": [
   {
    "id": "hf",
@@ -39,13 +39,13 @@
   {
    "id": "anthropic",
    "ok": true,
-   "count": 27,
+   "count": 28,
    "error": ""
   },
   {
    "id": "ms-research",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": ""
   },
   {
@@ -117,15 +117,14 @@
   {
    "id": "research-search",
    "ok": true,
-   "count": 2,
+   "count": 5,
    "error": ""
   },
   {
    "id": "research-verification",
-   "ok": true,
-   "count": 1,
-   "error": "",
-   "warning": "https://math.mit.edu/~drew/shortgrh/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/grhexplorer/：报告缺少可核对的署名、声明日期或更新时间"
+   "ok": false,
+   "count": 0,
+   "error": "https://math.mit.edu/~drew/grh/：fetch failed；https://math.mit.edu/~drew/shortgrh/：fetch failed；https://math.mit.edu/~drew/grhexplorer/：fetch failed"
   },
   {
    "id": "crossref",
@@ -136,7 +135,7 @@
   {
    "id": "cs2matches",
    "ok": true,
-   "count": 19,
+   "count": 15,
    "error": ""
   },
   {
