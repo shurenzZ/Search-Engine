@@ -1,10 +1,10 @@
 {
  "schema": 2,
- "hash": "c714e59a66b3d96e",
- "generatedAt": "2026-12-11T09:42:37.548Z",
- "generatedAtMs": 1796982157548,
- "itemCount": 219,
- "okCount": 19,
+ "hash": "122fe53133c4b65e",
+ "generatedAt": "2026-12-12T02:52:43.706Z",
+ "generatedAtMs": 1797043963706,
+ "itemCount": 222,
+ "okCount": 23,
  "sources": [
   {
    "id": "hf",
@@ -33,7 +33,7 @@
   {
    "id": "deepmind",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": ""
   },
   {
@@ -57,7 +57,7 @@
   {
    "id": "meta-ml",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": ""
   },
   {
@@ -98,33 +98,34 @@
   },
   {
    "id": "release-pytorch",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTP 403"
+   "error": ""
   },
   {
    "id": "release-transformers",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 1,
+   "error": ""
   },
   {
    "id": "release-vllm",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTP 403"
+   "error": ""
   },
   {
    "id": "research-search",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": ""
   },
   {
    "id": "research-verification",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "https://math.mit.edu/~drew/grh/：fetch failed；https://math.mit.edu/~drew/shortgrh/：fetch failed；https://math.mit.edu/~drew/grhexplorer/：fetch failed"
+   "error": "",
+   "warning": "https://math.mit.edu/~drew/shortgrh/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/grhexplorer/：报告缺少可核对的署名、声明日期或更新时间"
   },
   {
    "id": "crossref",
@@ -135,13 +136,13 @@
   {
    "id": "cs2matches",
    "ok": true,
-   "count": 15,
+   "count": 13,
    "error": ""
   },
   {
    "id": "ghtrend",
    "ok": true,
-   "count": 12,
+   "count": 15,
    "error": ""
   }
  ]
