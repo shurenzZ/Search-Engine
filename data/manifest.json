@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "hash": "addaac4d7670d6d4",
- "generatedAt": "2026-12-12T18:05:44.298Z",
- "generatedAtMs": 1797098744298,
- "itemCount": 178,
+ "hash": "74711082a6dd2586",
+ "generatedAt": "2026-12-13T07:32:37.767Z",
+ "generatedAtMs": 1797147157767,
+ "itemCount": 177,
  "okCount": 23,
  "sources": [
   {
@@ -125,7 +125,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "warning": "https://math.mit.edu/~drew/shortgrh/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/grhexplorer/：报告缺少可核对的署名、声明日期或更新时间"
+   "warning": "https://math.mit.edu/~drew/abc/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/schanuel/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/shortgrh/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/grhexplorer/：报告缺少可核对的署名、声明日期或更新时间"
   },
   {
    "id": "crossref",
@@ -136,7 +136,7 @@
   {
    "id": "cs2matches",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "error": ""
   },
   {
