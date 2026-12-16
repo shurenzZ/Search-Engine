@@ -1,10 +1,10 @@
 {
  "schema": 2,
- "hash": "329d7261f0817ec5",
- "generatedAt": "2026-12-15T07:58:52.127Z",
- "generatedAtMs": 1797321532127,
- "itemCount": 176,
- "okCount": 23,
+ "hash": "c5d1b2a7cd7a2dae",
+ "generatedAt": "2026-12-16T03:42:51.947Z",
+ "generatedAtMs": 1797392571947,
+ "itemCount": 216,
+ "okCount": 22,
  "sources": [
   {
    "id": "hf",
@@ -33,7 +33,7 @@
   {
    "id": "deepmind",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "error": ""
   },
   {
@@ -75,19 +75,19 @@
   {
    "id": "arxiv-math",
    "ok": true,
-   "count": 0,
+   "count": 12,
    "error": ""
   },
   {
    "id": "arxiv-physics",
    "ok": true,
-   "count": 0,
+   "count": 12,
    "error": ""
   },
   {
    "id": "arxiv-cs",
    "ok": true,
-   "count": 0,
+   "count": 12,
    "error": ""
   },
   {
@@ -117,15 +117,14 @@
   {
    "id": "research-search",
    "ok": true,
-   "count": 2,
+   "count": 7,
    "error": ""
   },
   {
    "id": "research-verification",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": "",
-   "warning": "https://math.mit.edu/~drew/erh/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/abc/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/schanuel/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/shortgrh/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/grhexplorer/：报告缺少可核对的署名、声明日期或更新时间"
+   "error": "https://math.mit.edu/~drew/grh/：fetch failed；https://math.mit.edu/~drew/erh/：fetch failed；https://math.mit.edu/~drew/abc/：fetch failed；https://math.mit.edu/~dre"
   },
   {
    "id": "crossref",
@@ -142,7 +141,7 @@
   {
    "id": "ghtrend",
    "ok": true,
-   "count": 13,
+   "count": 11,
    "error": ""
   }
  ]
