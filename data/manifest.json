@@ -1,10 +1,10 @@
 {
  "schema": 2,
- "hash": "c5d1b2a7cd7a2dae",
- "generatedAt": "2026-12-16T03:42:51.947Z",
- "generatedAtMs": 1797392571947,
- "itemCount": 216,
- "okCount": 22,
+ "hash": "6678641dbe51bf97",
+ "generatedAt": "2026-12-16T14:54:21.421Z",
+ "generatedAtMs": 1797432861421,
+ "itemCount": 217,
+ "okCount": 23,
  "sources": [
   {
    "id": "hf",
@@ -122,9 +122,10 @@
   },
   {
    "id": "research-verification",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "https://math.mit.edu/~drew/grh/：fetch failed；https://math.mit.edu/~drew/erh/：fetch failed；https://math.mit.edu/~drew/abc/：fetch failed；https://math.mit.edu/~dre"
+   "error": "",
+   "warning": "https://math.mit.edu/~drew/erh/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/abc/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/schanuel/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/shortgrh/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/grhexplorer/：报告缺少可核对的署名、声明日期或更新时间"
   },
   {
    "id": "crossref",
@@ -141,7 +142,7 @@
   {
    "id": "ghtrend",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "error": ""
   }
  ]
