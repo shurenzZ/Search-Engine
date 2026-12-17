@@ -1,10 +1,10 @@
 {
  "schema": 2,
- "hash": "ce54da83e64f771d",
- "generatedAt": "2026-12-17T09:44:25.918Z",
- "generatedAtMs": 1797500665918,
- "itemCount": 214,
- "okCount": 22,
+ "hash": "81d35b3178692ff3",
+ "generatedAt": "2026-12-17T16:05:29.296Z",
+ "generatedAtMs": 1797523529296,
+ "itemCount": 212,
+ "okCount": 19,
  "sources": [
   {
    "id": "hf",
@@ -98,21 +98,21 @@
   },
   {
    "id": "release-pytorch",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "id": "release-transformers",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "id": "release-vllm",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "id": "research-search",
@@ -135,13 +135,13 @@
   {
    "id": "cs2matches",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "error": ""
   },
   {
    "id": "ghtrend",
    "ok": true,
-   "count": 12,
+   "count": 11,
    "error": ""
   }
  ]
