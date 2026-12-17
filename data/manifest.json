@@ -1,10 +1,10 @@
 {
  "schema": 2,
- "hash": "d95113a974b1b32c",
- "generatedAt": "2026-12-17T02:49:20.195Z",
- "generatedAtMs": 1797475760195,
- "itemCount": 217,
- "okCount": 23,
+ "hash": "ce54da83e64f771d",
+ "generatedAt": "2026-12-17T09:44:25.918Z",
+ "generatedAtMs": 1797500665918,
+ "itemCount": 214,
+ "okCount": 22,
  "sources": [
   {
    "id": "hf",
@@ -117,15 +117,14 @@
   {
    "id": "research-search",
    "ok": true,
-   "count": 5,
+   "count": 3,
    "error": ""
   },
   {
    "id": "research-verification",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": "",
-   "warning": "https://math.mit.edu/~drew/erh/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/abc/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/schanuel/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/shortgrh/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/grhexplorer/：报告缺少可核对的署名、声明日期或更新时间"
+   "error": "https://math.mit.edu/~drew/grh/：fetch failed；https://math.mit.edu/~drew/erh/：fetch failed；https://math.mit.edu/~drew/abc/：fetch failed；https://math.mit.edu/~dre"
   },
   {
    "id": "crossref",
@@ -136,7 +135,7 @@
   {
    "id": "cs2matches",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": ""
   },
   {
