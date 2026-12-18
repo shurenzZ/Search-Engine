@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "hash": "83f61e0c3db08804",
- "generatedAt": "2026-12-18T05:16:27.811Z",
- "generatedAtMs": 1797570987811,
- "itemCount": 175,
+ "hash": "aaca95500f97c7b3",
+ "generatedAt": "2026-12-18T11:37:23.105Z",
+ "generatedAtMs": 1797593843105,
+ "itemCount": 212,
  "okCount": 23,
  "sources": [
   {
@@ -75,19 +75,19 @@
   {
    "id": "arxiv-math",
    "ok": true,
-   "count": 0,
+   "count": 12,
    "error": ""
   },
   {
    "id": "arxiv-physics",
    "ok": true,
-   "count": 0,
+   "count": 12,
    "error": ""
   },
   {
    "id": "arxiv-cs",
    "ok": true,
-   "count": 0,
+   "count": 12,
    "error": ""
   },
   {
@@ -136,13 +136,13 @@
   {
    "id": "cs2matches",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": ""
   },
   {
    "id": "ghtrend",
    "ok": true,
-   "count": 11,
+   "count": 13,
    "error": ""
   }
  ]
