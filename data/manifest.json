@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "hash": "6bb65abe15729d2a",
- "generatedAt": "2026-12-20T08:05:12.809Z",
- "generatedAtMs": 1797753912809,
- "itemCount": 175,
+ "hash": "e542276ecfbf00e0",
+ "generatedAt": "2026-12-20T14:30:33.481Z",
+ "generatedAtMs": 1797777033481,
+ "itemCount": 174,
  "okCount": 23,
  "sources": [
   {
@@ -125,7 +125,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "warning": "https://math.mit.edu/~drew/erh/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/abc/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/schanuel/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/shortgrh/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/grhexplorer/：报告缺少可核对的署名、声明日期或更新时间"
+   "warning": "https://math.mit.edu/~drew/openai-bsd/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/erh/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/abc/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/schanuel/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/shortgrh/：报告缺少可核对的署名、声明日期或更新时间"
   },
   {
    "id": "crossref",
@@ -136,7 +136,7 @@
   {
    "id": "cs2matches",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": ""
   },
   {
