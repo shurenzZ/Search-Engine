@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "hash": "40fd5e43614e96cd",
- "generatedAt": "2026-12-20T18:49:53.623Z",
- "generatedAtMs": 1797792593623,
- "itemCount": 164,
+ "hash": "e90f1f141925a0e4",
+ "generatedAt": "2026-12-20T22:20:33.240Z",
+ "generatedAtMs": 1797805233240,
+ "itemCount": 135,
  "okCount": 23,
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "id": "arxiv",
    "ok": true,
-   "count": 31,
+   "count": 0,
    "error": ""
   },
   {
@@ -117,7 +117,7 @@
   {
    "id": "research-search",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": ""
   },
   {
@@ -142,7 +142,7 @@
   {
    "id": "ghtrend",
    "ok": true,
-   "count": 13,
+   "count": 14,
    "error": ""
   }
  ]
