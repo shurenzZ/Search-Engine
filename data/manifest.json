@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "hash": "da1c5ca0b8ac0317",
- "generatedAt": "2026-12-23T15:46:19.382Z",
- "generatedAtMs": 1798040779382,
+ "hash": "2c3b50967bd64e0e",
+ "generatedAt": "2026-12-23T21:18:35.643Z",
+ "generatedAtMs": 1798060715643,
  "itemCount": 221,
  "okCount": 23,
  "sources": [
@@ -63,7 +63,7 @@
   {
    "id": "annals-math",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": ""
   },
   {
@@ -142,7 +142,7 @@
   {
    "id": "ghtrend",
    "ok": true,
-   "count": 20,
+   "count": 19,
    "error": ""
   }
  ]
