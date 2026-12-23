@@ -1,10 +1,10 @@
 {
  "schema": 2,
- "hash": "98c36a15ec6f0d07",
- "generatedAt": "2026-12-23T01:22:31.566Z",
- "generatedAtMs": 1797988951566,
+ "hash": "65286e9e02a03245",
+ "generatedAt": "2026-12-23T07:50:58.598Z",
+ "generatedAtMs": 1798012258598,
  "itemCount": 221,
- "okCount": 23,
+ "okCount": 19,
  "sources": [
   {
    "id": "hf",
@@ -16,7 +16,8 @@
    "id": "arxiv",
    "ok": true,
    "count": 40,
-   "error": ""
+   "error": "",
+   "warning": "Atom 接口暂不可用，已从官方 RSS 收录新稿：HTTP 429"
   },
   {
    "id": "openai",
@@ -63,7 +64,7 @@
   {
    "id": "annals-math",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "error": ""
   },
   {
@@ -98,21 +99,21 @@
   },
   {
    "id": "release-pytorch",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "id": "release-transformers",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "id": "release-vllm",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "id": "research-search",
@@ -122,10 +123,9 @@
   },
   {
    "id": "research-verification",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": "",
-   "warning": "https://math.mit.edu/~drew/openai-bsd/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/erh/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/abc/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/schanuel/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/shortgrh/：报告缺少可核对的署名、声明日期或更新时间"
+   "error": "https://math.mit.edu/~drew/grh/：fetch failed；https://math.mit.edu/~drew/openai-bsd/：fetch failed；https://math.mit.edu/~drew/erh/：fetch failed；https://math.mit.e"
   },
   {
    "id": "crossref",
@@ -142,7 +142,7 @@
   {
    "id": "ghtrend",
    "ok": true,
-   "count": 21,
+   "count": 20,
    "error": ""
   }
  ]
