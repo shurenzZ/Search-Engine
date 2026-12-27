@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "hash": "e7eb97fe9c6a918b",
- "generatedAt": "2026-12-27T16:37:58.901Z",
- "generatedAtMs": 1798389478901,
- "itemCount": 165,
+ "hash": "be127ad4131e7efb",
+ "generatedAt": "2026-12-27T21:01:05.018Z",
+ "generatedAtMs": 1798405265018,
+ "itemCount": 127,
  "okCount": 22,
  "sources": [
   {
@@ -15,7 +15,7 @@
   {
    "id": "arxiv",
    "ok": true,
-   "count": 40,
+   "count": 0,
    "error": ""
   },
   {
@@ -141,7 +141,7 @@
   {
    "id": "ghtrend",
    "ok": true,
-   "count": 11,
+   "count": 13,
    "error": ""
   }
  ]
