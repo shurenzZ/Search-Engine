@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "hash": "671e982e76a766ff",
- "generatedAt": "2026-12-28T08:04:15.334Z",
- "generatedAtMs": 1798445055334,
- "itemCount": 126,
+ "hash": "789b0a6e0744d0ec",
+ "generatedAt": "2026-12-28T18:58:49.236Z",
+ "generatedAtMs": 1798484329236,
+ "itemCount": 124,
  "okCount": 22,
  "sources": [
   {
@@ -16,8 +16,7 @@
    "id": "arxiv",
    "ok": true,
    "count": 0,
-   "error": "",
-   "warning": "Atom 接口暂不可用，已从官方 RSS 收录新稿：The operation was aborted due to timeout"
+   "error": ""
   },
   {
    "id": "openai",
@@ -28,7 +27,7 @@
   {
    "id": "googleai",
    "ok": true,
-   "count": 10,
+   "count": 11,
    "error": ""
   },
   {
@@ -46,7 +45,7 @@
   {
    "id": "ms-research",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": ""
   },
   {
@@ -142,7 +141,7 @@
   {
    "id": "ghtrend",
    "ok": true,
-   "count": 13,
+   "count": 11,
    "error": ""
   }
  ]
