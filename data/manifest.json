@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "hash": "4e7ee62aea2101e2",
- "generatedAt": "2026-12-28T01:02:56.682Z",
- "generatedAtMs": 1798419776682,
- "itemCount": 127,
+ "hash": "671e982e76a766ff",
+ "generatedAt": "2026-12-28T08:04:15.334Z",
+ "generatedAtMs": 1798445055334,
+ "itemCount": 126,
  "okCount": 22,
  "sources": [
   {
@@ -17,7 +17,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "warning": "Atom 接口暂不可用，已从官方 RSS 收录新稿：HTTP 429"
+   "warning": "Atom 接口暂不可用，已从官方 RSS 收录新稿：The operation was aborted due to timeout"
   },
   {
    "id": "openai",
@@ -118,7 +118,7 @@
   {
    "id": "research-search",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": ""
   },
   {
