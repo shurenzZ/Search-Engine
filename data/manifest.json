@@ -1,15 +1,15 @@
 {
  "schema": 2,
- "hash": "789b0a6e0744d0ec",
- "generatedAt": "2026-12-28T18:58:49.236Z",
- "generatedAtMs": 1798484329236,
- "itemCount": 124,
+ "hash": "530557d5ba931c91",
+ "generatedAt": "2026-12-29T02:23:17.930Z",
+ "generatedAtMs": 1798510997930,
+ "itemCount": 122,
  "okCount": 22,
  "sources": [
   {
    "id": "hf",
    "ok": true,
-   "count": 24,
+   "count": 21,
    "error": ""
   },
   {
@@ -129,7 +129,7 @@
   {
    "id": "crossref",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": ""
   },
   {
