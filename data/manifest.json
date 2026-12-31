@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "hash": "89e92aaf3709b3db",
- "generatedAt": "2026-12-31T00:04:55.935Z",
- "generatedAtMs": 1798675495935,
+ "hash": "ae9f46b55a2afd88",
+ "generatedAt": "2026-12-31T06:14:27.728Z",
+ "generatedAtMs": 1798697667728,
  "itemCount": 196,
  "okCount": 22,
  "sources": [
@@ -16,8 +16,7 @@
    "id": "arxiv",
    "ok": true,
    "count": 40,
-   "error": "",
-   "warning": "Atom 接口暂不可用，已从官方 RSS 收录新稿：The operation was aborted due to timeout"
+   "error": ""
   },
   {
    "id": "openai",
