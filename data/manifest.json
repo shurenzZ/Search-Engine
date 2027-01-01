@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "hash": "064b1779f5d61937",
- "generatedAt": "2027-01-01T01:53:53.084Z",
- "generatedAtMs": 1798768433084,
- "itemCount": 188,
+ "hash": "699a50ca53e27123",
+ "generatedAt": "2027-01-01T09:44:20.358Z",
+ "generatedAtMs": 1798796660358,
+ "itemCount": 187,
  "okCount": 22,
  "sources": [
   {
@@ -21,7 +21,7 @@
   {
    "id": "openai",
    "ok": true,
-   "count": 12,
+   "count": 11,
    "error": ""
   },
   {
@@ -124,7 +124,7 @@
    "id": "research-verification",
    "ok": false,
    "count": 0,
-   "error": "https://math.mit.edu/~drew/grh/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/gln/：报告缺少可核对的署名、声明日期或更新时间；https://math.mit.edu/~drew/openai-bsd/：报告缺少可核对的署名、声明日期"
+   "error": "https://math.mit.edu/~drew/grh/：fetch failed；https://math.mit.edu/~drew/gln/：fetch failed；https://math.mit.edu/~drew/openai-bsd/：fetch failed；https://math.mit.e"
   },
   {
    "id": "crossref",
